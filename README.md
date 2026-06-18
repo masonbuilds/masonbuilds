@@ -1,16 +1,17 @@
-## Hi there 👋
+👋🏻 Hi, I'm Mason
 
-<!--
-**masonbuilds/masonbuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineer focused on building reliable data platforms,
+automation tools, and cloud-based solutions.
 
-Here are some ideas to get you started:
+Currently building enterprise data systems with:
+• Python
+• SQL
+• Azure
+• Snowflake
+• Airflow
+• CI/CD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A majority of my production contributions are within
+private enterprise repositories. Public projects showcase
+sanitized implementations, architecture patterns, and
+personal engineering work.
